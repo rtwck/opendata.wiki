@@ -1,1 +1,1 @@
-<pre> <img width="200" height="44" alt="grafik" src="https://github.com/user-attachments/assets/c1c0579f-1688-4e39-b7c2-2d82a419aba5" />                               Swiss Community Day on Data 2025                               Open Data Zug </pre>
+<pre> <img width="100" height="22" alt="grafik" src="https://github.com/user-attachments/assets/c1c0579f-1688-4e39-b7c2-2d82a419aba5" />                                    Swiss Community Day on Data 2025                                    Open Data Zug </pre>
